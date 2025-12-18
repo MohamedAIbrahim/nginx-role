@@ -1,0 +1,7 @@
+#SPDX-License-Identifier: MIT-0
+---
+# defaults file for nginx-role
+document_root: "/var/www/html"
+server_name: "nginx.com"
+allowed_ips:
+  - 10.13.104.1 # My Host IP

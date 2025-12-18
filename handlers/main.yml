@@ -1,0 +1,7 @@
+#SPDX-License-Identifier: MIT-0
+---
+# handlers file for nginx-role
+- name: Restart Nginx # Must Be Same Name In notify
+  ansible.builtin.service:
+    name: nginx
+    state: restarted
